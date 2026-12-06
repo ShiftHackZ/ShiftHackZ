@@ -144,16 +144,6 @@
 
 ![](https://komarev.com/ghpvc/?username=ShiftHackZ&style=for-the-badge)
 
-[![GitHub stats (light)](https://github-readme-stats.vercel.app/api?username=ShiftHackZ&rank_icon=github&show_icons=true&theme=default#gh-light-mode-only)](https://github.com/ShiftHackZ#gh-light-mode-only)
-
-[![GitHub stats (dark)](https://github-readme-stats.vercel.app/api?username=ShiftHackZ&rank_icon=github&show_icons=true&theme=dracula#gh-dark-mode-only)](https://github.com/ShiftHackZ#gh-dark-mode-only)
-
-<br />
-
-[![Top Languages (light)](https://github-readme-stats.vercel.app/api/top-langs/?username=ShiftHackZ&hide_progress=false&layout=compact&langs_count=10&theme=default#gh-light-mode-only)](https://github.com/ShiftHackZ#gh-light-mode-only)
-
-[![Top Languages (dark)](https://github-readme-stats.vercel.app/api/top-langs/?username=ShiftHackZ&hide_progress=false&layout=compact&langs_count=10&theme=dracula#gh-dark-mode-only)](https://github.com/ShiftHackZ#gh-dark-mode-only)
-
 <!---
 ShiftHackZ/ShiftHackZ is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
