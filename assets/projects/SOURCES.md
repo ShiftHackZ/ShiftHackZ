@@ -2,7 +2,6 @@
 
 Local 512 × 512 PNG assets, each with a 114 px corner radius and transparent corners. The README displays
 them at 88 × 88, without relying on CSS that GitHub strips from profile READMEs.
-Artwork was retrieved from the projects below on 2026-11-23.
 
 | File              | Original artwork                                                                                                  | Treatment                                                                             |
 | ----------------- | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
@@ -11,6 +10,7 @@ Artwork was retrieved from the projects below on 2026-11-23.
 | `ellmsha.png`     | eLLMsha installed application artwork (`Resources/pwa/icon-512.png`)                                              | Original app icon matching the supplied reference; transparent outer padding trimmed. |
 | `xavucontrol.png` | [Xavucontrol app icon](https://xavucontrol.moroz.cc/assets/app-icon.png)                                          | Rounded mask.                                                                         |
 | `d10g3n.png`      | [D10G3N Live vinyl artwork](https://d10g3n.live/assets/placeholder.svg)                                           | Rasterized with a matching background and rounded mask.                               |
+| `opencode-plugins.png` | [Official OpenCode glyph](https://opencode.ai/brand/files/opencode-logo-dark-square.svg) | Styled with Codex ImageGen on a graphite tile, then masked to match the grid. |
 | `wooapp.png`      | [WooApp shopping bag](https://github.com/ShiftHackZ/WooCommerceMobile/blob/master/assets/images/woo_app_icon.png) | Shopping bag centered on a pale blue tile.                                            |
 
 Brand artwork belongs to its respective project. These files are presentation
