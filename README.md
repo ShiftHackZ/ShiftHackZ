@@ -2,6 +2,10 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/ShiftHackZ/ShiftHackZ/master/.github/pacman.gif" /></p>
 
+<p align="center">
+  <a href="https://github.com/yalongwastaken/git-koi"><img src="koi/koi.gif" width="256" alt="My koi, redrawn every night from the day's activity" /></a>
+</p>
+
 ## <img src="https://raw.githubusercontent.com/ShiftHackZ/ShiftHackZ/master/.github/pikachu.gif" height="30" /> About me:
 
 👋 Hi, I’m Dmitriy Moroz (aka [ShiftHackZ](https://github.com/ShiftHackZ), [D10G3N](https://d10g3n.live)).
