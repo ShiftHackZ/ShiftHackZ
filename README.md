@@ -29,25 +29,19 @@
       <p>Web, mobile<br />& AI products.</p>
     </td>
     <td align="center" valign="top" width="300">
-      <a href="https://edu.moroz.cc"><img src="assets/projects/education.png" width="88" height="88" alt="Moroz Inc. Education icon" /></a>
-      <br /><br />
-      <a href="https://edu.moroz.cc"><strong>Moroz Inc. Education</strong></a>
-      <p>Courses & practical<br />learning materials.</p>
-    </td>
-    <td align="center" valign="top" width="300">
       <a href="https://sdai.moroz.cc"><img src="assets/projects/sdai.png" width="88" height="88" alt="SDAI icon" /></a>
       <br /><br />
       <a href="https://sdai.moroz.cc"><strong>SDAI</strong></a>
       <p>AI art for<br />Android & iOS.</p>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="300">
       <a href="https://xavucontrol.moroz.cc"><img src="assets/projects/xavucontrol.png" width="88" height="88" alt="Xavucontrol icon" /></a>
       <br /><br />
       <a href="https://xavucontrol.moroz.cc"><strong>Xavucontrol</strong></a>
       <p>Audio routing<br />for macOS.</p>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="300">
       <a href="https://d10g3n.live"><img src="assets/projects/d10g3n.png" width="88" height="88" alt="D10G3N Live icon" /></a>
       <br /><br />
@@ -60,14 +54,14 @@
       <a href="https://opencode.moroz.cc"><strong>OpenCode Plugins</strong></a>
       <p>File review, time tracking<br />& project memory.</p>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="300">
       <a href="https://github.com/ShiftHackZ/ellmsha"><img src="assets/projects/ellmsha.png" width="88" height="88" alt="eLLMsha icon" /></a>
       <br /><br />
       <a href="https://github.com/ShiftHackZ/ellmsha"><strong>eLLMsha</strong></a>
       <p>AI agents &<br />project memory.</p>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="300">
       <a href="https://github.com/ShiftHackZ/WooCommerceMobile"><img src="assets/projects/wooapp.png" width="88" height="88" alt="WooApp icon" /></a>
       <br /><br />
