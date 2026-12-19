@@ -12,9 +12,10 @@
 
 🌱 Education: Ph.D. in Computer Science.
 
-## <img src="https://raw.githubusercontent.com/ShiftHackZ/ShiftHackZ/master/.github/contact.gif" height="30" /> How to contact me:
+## <img src="https://raw.githubusercontent.com/ShiftHackZ/ShiftHackZ/master/.github/contact.gif" height="30" /> Contacts:
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moroz-dm-m/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ShiftHackZ)
 
 ✉️ Email: <a href="mailto:dmitriy@moroz.cc">dmitriy@moroz.cc</a>
 
@@ -43,6 +44,12 @@
   </tr>
   <tr>
     <td align="center" valign="top" width="300">
+      <a href="https://github.com/ShiftHackZ/CamMyMac"><img src="assets/projects/cammymac.png" width="88" height="88" alt="CamMyMac icon" /></a>
+      <br /><br />
+      <a href="https://github.com/ShiftHackZ/CamMyMac"><strong>CamMyMac</strong></a>
+      <p>Virtual camera<br />for macOS.</p>
+    </td>
+    <td align="center" valign="top" width="300">
       <a href="https://xavucontrol.moroz.cc"><img src="assets/projects/xavucontrol.png" width="88" height="88" alt="Xavucontrol icon" /></a>
       <br /><br />
       <a href="https://xavucontrol.moroz.cc"><strong>Xavucontrol</strong></a>
@@ -54,14 +61,14 @@
       <a href="https://d10g3n.live"><strong>D10G3N Live</strong></a>
       <p>Original music.<br />Albums & tracks.</p>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="300">
       <a href="https://opencode.moroz.cc"><img src="assets/projects/opencode-plugins.png" width="88" height="88" alt="OpenCode Plugins icon" /></a>
       <br /><br />
       <a href="https://opencode.moroz.cc"><strong>OpenCode Plugins</strong></a>
       <p>File review, time tracking<br />& project memory.</p>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="300">
       <a href="https://github.com/ShiftHackZ/ellmsha"><img src="assets/projects/ellmsha.png" width="88" height="88" alt="eLLMsha icon" /></a>
       <br /><br />
